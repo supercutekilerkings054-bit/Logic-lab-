@@ -1,4 +1,5 @@
 .DS_Store
+**/.DS_Store
 
 # Images
 images/avatars/
@@ -16,4 +17,4 @@ system/expressionengine/config/config.php
 sized/
 thumbs/
 _thumbs/
-*/expressionengine/cache/*
+**/expressionengine/cache/**
